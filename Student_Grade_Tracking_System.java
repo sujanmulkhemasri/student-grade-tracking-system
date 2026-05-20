@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Task1_CodeAlpha {
+public class Student_Grade_Tracking_System {
     public static void main(String[] args) {
         System.out.println("Welcome to Student Tracker System!!!");
         /*
@@ -119,11 +119,15 @@ public class Task1_CodeAlpha {
 
         //Toppers names and roll numbers display
         System.out.println("The Students with highest grade(grade - 10) is(are) : ");
+        if(c==0)
+            System.out.println("No 10 grader Students present!!!");
+        else{
         for(i=0;i<c;i++)
         {
             System.out.print("Roll: " + highRolls[i]);
             System.out.print(" --> ");
             System.out.println(highNames[i]);
+        }
         }
 
 
