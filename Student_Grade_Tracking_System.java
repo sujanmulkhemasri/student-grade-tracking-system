@@ -137,9 +137,13 @@ public class Student_Grade_Tracking_System {
 
         // failures names display
         System.out.println("The failures are : ");
+        if(f_c == 0)
+            System.out.println("No failure Students present!!!");
+        else{
         for(i=0;i<f_c;i++)
         {
             System.out.println("*" + failures[i] + "- Roll : " + failures_rolls[i]);
+        }
         }
 
         
